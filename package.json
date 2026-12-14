@@ -5,7 +5,7 @@
 		"generate": "sponsorkit"
 	},
 	"devDependencies": {
-		"sponsorkit": "^17.1.1"
+		"sponsorkit": "^19.0.0"
 	},
-	"packageManager": "pnpm@11.7.0"
+	"packageManager": "pnpm@12.29.0"
 }
